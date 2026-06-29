@@ -1,0 +1,42 @@
+<svg width="390" height="844" viewBox="0 0 390 844" xmlns="http://www.w3.org/2000/svg" role="img" font-family="-apple-system, Helvetica, Arial, sans-serif">
+<title>Building Routines — workout effectiveness score and heart-rate zones</title>
+<rect width="390" height="844" fill="#0B1426"/>
+<text x="28" y="40" fill="#EEF2F9" font-size="14" font-weight="600">9:41</text>
+<rect x="338" y="30" width="24" height="12" rx="3" fill="none" stroke="#EEF2F9" stroke-width="1.2"/>
+<rect x="340" y="32" width="16" height="8" rx="1.5" fill="#EEF2F9"/>
+<text x="24" y="92" fill="#EEF2F9" font-size="24" font-weight="600">Workout analytics</text>
+<rect x="20" y="112" width="350" height="150" rx="18" fill="#16243F" stroke="#22304d" stroke-width="1"/>
+<circle cx="100" cy="187" r="46" fill="none" stroke="#1f3152" stroke-width="12"/>
+<circle cx="100" cy="187" r="46" fill="none" stroke="#34D399" stroke-width="12" stroke-linecap="round" stroke-dasharray="237 52" transform="rotate(-90 100 187)"/>
+<text x="100" y="196" text-anchor="middle" fill="#EEF2F9" font-size="28" font-weight="700">8.2</text>
+<text x="172" y="172" fill="#EEF2F9" font-size="16" font-weight="600">Effectiveness</text>
+<text x="172" y="198" fill="#34D399" font-size="14" font-weight="600">Strong session</text>
+<text x="172" y="222" fill="#97A3B8" font-size="12">Volume + variety on point</text>
+<text x="24" y="312" fill="#EEF2F9" font-size="15" font-weight="600">Heart-rate zones</text>
+<text x="24" y="346" fill="#97A3B8" font-size="13">Z1</text>
+<rect x="60" y="336" width="260" height="12" rx="6" fill="#1f3152"/>
+<rect x="60" y="336" width="70" height="12" rx="6" fill="#6FA8FF"/>
+<text x="366" y="346" text-anchor="end" fill="#97A3B8" font-size="12">6 min</text>
+<text x="24" y="382" fill="#97A3B8" font-size="13">Z2</text>
+<rect x="60" y="372" width="260" height="12" rx="6" fill="#1f3152"/>
+<rect x="60" y="372" width="150" height="12" rx="6" fill="#34D399"/>
+<text x="366" y="382" text-anchor="end" fill="#97A3B8" font-size="12">14 min</text>
+<text x="24" y="418" fill="#97A3B8" font-size="13">Z3</text>
+<rect x="60" y="408" width="260" height="12" rx="6" fill="#1f3152"/>
+<rect x="60" y="408" width="220" height="12" rx="6" fill="#FBBF24"/>
+<text x="366" y="418" text-anchor="end" fill="#97A3B8" font-size="12">21 min</text>
+<text x="24" y="454" fill="#97A3B8" font-size="13">Z4</text>
+<rect x="60" y="444" width="260" height="12" rx="6" fill="#1f3152"/>
+<rect x="60" y="444" width="120" height="12" rx="6" fill="#F0997B"/>
+<text x="366" y="454" text-anchor="end" fill="#97A3B8" font-size="12">9 min</text>
+<text x="24" y="490" fill="#97A3B8" font-size="13">Z5</text>
+<rect x="60" y="480" width="260" height="12" rx="6" fill="#1f3152"/>
+<rect x="60" y="480" width="50" height="12" rx="6" fill="#F87171"/>
+<text x="366" y="490" text-anchor="end" fill="#97A3B8" font-size="12">3 min</text>
+<text x="195" y="566" text-anchor="middle" fill="#5d6e88" font-size="13">Trends update after every set · Analytics Pro</text>
+<line x1="20" y1="780" x2="370" y2="780" stroke="#1a2740" stroke-width="1"/>
+<rect x="44" y="800" width="20" height="18" rx="5" fill="#33425e"/>
+<rect x="140" y="800" width="20" height="18" rx="5" fill="#33425e"/>
+<rect x="236" y="798" width="22" height="22" rx="6" fill="#3A7DEF"/>
+<rect x="324" y="800" width="20" height="18" rx="5" fill="#33425e"/>
+</svg>
